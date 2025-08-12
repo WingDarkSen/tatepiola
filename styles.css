@@ -1,0 +1,68 @@
+/* Botón compacto junto al buscador */
+.ytad-compact-btn{
+  all: unset;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  margin-left: 8px;
+  border-radius: 999px;
+  background: var(--ytad-bg, #ffd54f);
+  color: #000;
+  font: 600 12px/1 system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  box-shadow: 0 1px 3px rgba(0,0,0,.2);
+  cursor: pointer;
+  z-index: 2147483000;
+}
+.ytad-compact-btn .ytad-badge-text{ min-width: 10px; text-align:center; }
+.ytad-compact-btn .ytad-ellipsis{ opacity:.8; }
+
+/* Panel desplegable */
+.ytad-panel{
+  position: absolute;
+  min-width: 240px;
+  background: #111827;
+  color: #f9fafb;
+  border: 1px solid #1f2937;
+  border-radius: 10px;
+  box-shadow: 0 12px 28px rgba(0,0,0,.45);
+  z-index: 2147483001;
+}
+.ytad-panel-header{
+  padding: 10px 12px;
+  font-size: 14px;
+  font-weight: 700;
+  background: #0b1220;
+  border-bottom: 1px solid #1f2937;
+}
+.ytad-panel-body{ padding: 10px 12px 12px; font-size: 13px; }
+.ytad-field{ display:flex; flex-direction:column; gap:6px; margin-bottom:10px; }
+
+.ytad-panel select,
+.ytad-panel input[type="range"]{
+  width:100%;
+  font-size:13px;
+  padding:6px 8px;
+  border-radius:6px;
+  border:1px solid #374151;
+  background:#111827;
+  color:#f9fafb;
+  outline:none;
+}
+
+/* Badge flotante de respaldo (si no se puede anclar al buscador) */
+.ytad-overlay-badge{
+  position: fixed;
+  color: #000;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.25);
+  font: 14px/24px system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  min-width: 24px; min-height: 24px; text-align:center;
+  z-index: 2147482999;
+}
+.pos-tr{ top:10px; right:10px; }
+.pos-tl{ top:10px; left:10px; }
+.pos-br{ bottom:10px; right:10px; }
+.pos-bl{ bottom:10px; left:10px; }
